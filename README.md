@@ -2,7 +2,7 @@
 
 **Incident Responder · SOC Analyst (L2) · Detection Engineering**
 
-[Portfolio](https://h4dh3s.github.io/porto-BT/) · [X / Twitter (@unamedfts)](https://x.com/unamedfts) · [h4dh3s@gmail.com](mailto:h4dh3s@gmail.com)
+[Portfolio](https://h4dh3s.pages.dev/) · [X / Twitter (@unamedfts)](https://x.com/unamedfts) · [h4dh3s@gmail.com](mailto:h4dh3s@gmail.com)
 
 ---
 
@@ -25,7 +25,7 @@ Hands-on incident response, threat hunting, and detection engineering across ent
 | [**wazuh-detections**](https://github.com/h4dh3s/wazuh-detections) | Detection-as-Code | Wazuh XML rules mapped to MITRE ATT&CK with Sigma equivalents, CI unit checks, false-positive & evasion notes, and lab validation tracking |
 | [**finsec-detection-triage-engine**](https://github.com/h4dh3s/finsec-detection-triage-engine) | SOC Automation | Multi-layer SOC L2 triage & Detection-as-Code framework for financial environments (`Python`, `PowerShell`, `Bash`, `Wazuh`, `QRadar`, `Sigma`) |
 | [**remake-nebula--blue-team_lab-**](https://github.com/h4dh3s/remake-nebula--blue-team_lab-) | Cloud-Native DFIR Lab | *SolarFlare* — Kubernetes CRIU container checkpoint and JVM memory forensics blue-team scenario lab |
-| [**porto-BT**](https://github.com/h4dh3s/porto-BT) | Portfolio | Editorial static Blue Team / DFIR portfolio built with Astro ([live site](https://h4dh3s.github.io/porto-BT/)) |
+| [**porto-BT**](https://github.com/h4dh3s/porto-BT) | Portfolio | Editorial static Blue Team / DFIR portfolio built with Astro ([live site](https://h4dh3s.pages.dev/)) |
 
 ---
 
