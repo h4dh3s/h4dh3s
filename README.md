@@ -21,8 +21,6 @@ Hands-on incident response, threat hunting, and detection engineering across ent
 | Project | Domain | Highlights |
 | :--- | :--- | :--- |
 | [**clickfix-framextv-legionloader-case-study**](https://github.com/h4dh3s/clickfix-framextv-legionloader-case-study) | DFIR Case Study | 13-phase sanitized investigation: `ClickFix` -> 7-stage loader -> `LegionLoader` + Chrome ABE bypass, `$MFT`/`$UsnJrnl`, live `malfind` Halo's Gate stub, `0/4,102` System32 YARA FP benchmark |
-| [**clickfix-framextv-dfir-lab**](https://github.com/h4dh3s/clickfix-framextv-dfir-lab) | DFIR Lab | 35-question Senior SOC / L3 DFIR & memory forensics challenge with reproducible master writeup, IOCs, and detection pack |
-| [**clickfix-legionloader-re-lab**](https://github.com/h4dh3s/clickfix-legionloader-re-lab) | Reverse Engineering Lab | 7-stage RE roadmap with deterministic Python unpackers (AES-256-CBC, XTEA, CryptoAPI, 48-round Feistel), Win32 RWX debuggers, and YARA rules |
 | [**case-xloader-invoice-campaign**](https://github.com/h4dh3s/case-xloader-invoice-campaign) | DFIR Case Study | Sanitized `TLP:CLEAR` phishing-to-in-memory `XLoader` investigation: 16-page formal IR PDF, 13 Chainsaw-replayed Sigma rules, 6 YARA rules, 165 defanged IOCs |
 | [**wazuh-detections**](https://github.com/h4dh3s/wazuh-detections) | Detection-as-Code | Wazuh XML rules mapped to MITRE ATT&CK with Sigma equivalents, CI unit checks, false-positive & evasion notes, and lab validation tracking |
 | [**finsec-detection-triage-engine**](https://github.com/h4dh3s/finsec-detection-triage-engine) | SOC Automation | Multi-layer SOC L2 triage & Detection-as-Code framework for financial environments (`Python`, `PowerShell`, `Bash`, `Wazuh`, `QRadar`, `Sigma`) |
@@ -40,3 +38,4 @@ Hands-on incident response, threat hunting, and detection engineering across ent
 ---
 
 > *All public case studies and labs are strictly sanitized (`TLP:CLEAR`) with no raw forensic evidence, client identifiers, or live malware binaries.*
+
