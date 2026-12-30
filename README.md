@@ -24,7 +24,7 @@ Hands-on incident response, threat hunting, and detection engineering across ent
 | [**case-xloader-invoice-campaign**](https://github.com/h4dh3s/case-xloader-invoice-campaign) | DFIR Case Study | Sanitized `TLP:CLEAR` phishing-to-in-memory `XLoader` investigation: 16-page formal IR PDF, 13 Chainsaw-replayed Sigma rules, 6 YARA rules, 165 defanged IOCs |
 | [**wazuh-detections**](https://github.com/h4dh3s/wazuh-detections) | Detection-as-Code | Wazuh XML rules mapped to MITRE ATT&CK with Sigma equivalents, CI unit checks, false-positive & evasion notes, and lab validation tracking |
 | [**finsec-detection-triage-engine**](https://github.com/h4dh3s/finsec-detection-triage-engine) | SOC Automation | Multi-layer SOC L2 triage & Detection-as-Code framework for financial environments (`Python`, `PowerShell`, `Bash`, `Wazuh`, `QRadar`, `Sigma`) |
-| [**remake-nebula--blue-team_lab-**](https://github.com/h4dh3s/remake-nebula--blue-team_lab-) | Cloud-Native DFIR Lab | *SolarFlare* — Kubernetes CRIU container checkpoint and JVM memory forensics blue-team scenario lab |
+| [**solarflare-k8s-criu-dfir-lab**](https://github.com/h4dh3s/solarflare-k8s-criu-dfir-lab) | Cloud-Native DFIR Lab | *SolarFlare* — Reproducible offline Kubernetes CRIU container checkpoint & JVM memory forensics lab with automated Python verifier (`verify_solarflare.py`) |
 | [**porto-BT**](https://github.com/h4dh3s/porto-BT) | Portfolio | Editorial static Blue Team / DFIR portfolio built with Astro ([live site](https://h4dh3s.pages.dev/)) |
 
 ---
