@@ -20,6 +20,8 @@ Hands-on incident response, threat hunting, and detection engineering across ent
 
 | Project | Domain | Highlights |
 | :--- | :--- | :--- |
+| [**case-rainmeter-rust-rat-uacme59**](https://github.com/h4dh3s/case-rainmeter-rust-rat-uacme59) | DFIR & Malware RE | Rainmeter DLL side-loading -> `UACMe #59` -> `SYSTEM` BootTrigger task -> 2-stage `svchost.exe` injection -> custom x64 Rust RAT (`server_rs`), masked-ChaCha20 WebSocket C2 (`0x02072024`), 6 Sigma + 3 Suricata + 3 YARA (`0/3,555` Windows PE FP) |
+| [**case-winos4-evernote-byovd**](https://github.com/h4dh3s/case-winos4-evernote-byovd) | DFIR & Malware RE | Evernote DLL side-loading in `.img` -> date-gated `Winos 4.0` / ValleyRAT (`2026-12-21`) -> `CMSTPLUA` UAC bypass -> dual BYOVD (`RCFlCtrl.sys` + `ardrv.sys`), Frida 17 RC4 extraction, 6 Sigma + 4 Suricata + 2 YARA (`0/46,162` Windows FP) |
 | [**clickfix-framextv-legionloader-case-study**](https://github.com/h4dh3s/clickfix-framextv-legionloader-case-study) | DFIR Case Study | 13-phase sanitized investigation: `ClickFix` -> 7-stage loader -> `LegionLoader` + Chrome ABE bypass, `$MFT`/`$UsnJrnl`, live `malfind` Halo's Gate stub, `0/4,102` System32 YARA FP benchmark |
 | [**case-xloader-invoice-campaign**](https://github.com/h4dh3s/case-xloader-invoice-campaign) | DFIR Case Study | Sanitized `TLP:CLEAR` phishing-to-in-memory `XLoader` investigation: 16-page formal IR PDF, 13 Chainsaw-replayed Sigma rules, 6 YARA rules, 165 defanged IOCs |
 | [**wazuh-detections**](https://github.com/h4dh3s/wazuh-detections) | Detection-as-Code | Wazuh XML rules mapped to MITRE ATT&CK with Sigma equivalents, CI unit checks, false-positive & evasion notes, and lab validation tracking |
